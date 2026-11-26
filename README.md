@@ -48,9 +48,9 @@ DSA/
 
 | Directory | Description |
 |---|---|
-| `LeetCode/` | Solutions to problems attempted on LeetCode. |
-| `Practise/` | General programming practice, experiments, and implementations. |
-| `Topics/` | Learning and practising DSA concepts organised by topic. |
+| `DSA/LeetCode/` | Solutions to problems attempted on LeetCode. |
+| `DSA/Practise/` | General programming practice, experiments, and implementations. |
+| `DSA/Topics/` | Learning and practising DSA concepts organised by topic. |
 
 ---
 
