@@ -32,4 +32,4 @@
 *.app
 
 # Folder Files
-*.vscode
+.vscode
