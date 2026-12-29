@@ -82,5 +82,6 @@ void Continue()
 }
 
 int main(){
+    factor();
     return 0;
 }
