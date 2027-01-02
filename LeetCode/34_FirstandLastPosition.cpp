@@ -47,7 +47,7 @@ int searchRange(){
         else
         end=mid-1;
     }
-    //I DON'T KNOW HOW TO PRINT THIS SHIT.
+    //I DON'T KNOW HOW TO PRINT THIS SHIT. (Because idk about vectors)
 
     // vector<int>a(2);
     // a[0]=first;
