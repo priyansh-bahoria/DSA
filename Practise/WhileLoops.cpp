@@ -25,13 +25,14 @@ void factor(){
     cout <<"Enter a number: ";
     cin>>n;
 
+    cout << "Factors of "<< n <<":-" << endl;
     int i=1;
     while (i<=n){
         if (n%i==0) cout << i<<endl;
         i++;
     }
-    
 }
+
 //HW
 void OddEven(){
     int n;
@@ -57,12 +58,12 @@ void doWhile(){
     do{
         sum = sum+i;
         i++;
-        
+
     }while(i<=n);
     cout << sum;
 }
 
-//Break: break the loop acc to the codition. 
+//Break: break the loop acc to the codition.
 void Break(){
     int i=1;
     while(i<=10){
