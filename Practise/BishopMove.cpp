@@ -1,6 +1,6 @@
 #include <iostream>
 using namespace std;
-// Bishop(oot) moves only diagonally and a chess board is 8*8
+// Bishop in chess only moves diagonally and a chess board is 8*8.
 // Question: 
 
 int bishop(int a, int b){
